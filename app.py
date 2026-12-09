@@ -71,7 +71,7 @@ USERS_FILE = os.path.join(CURRENT_DIR, "users.json")
 COUPONS_FILE = os.path.join(CURRENT_DIR, "coupons.json")
 NOTICES_FILE = os.path.join(CURRENT_DIR, "notices.json")
 TEAMS_DIR = os.path.join(CURRENT_DIR, "teams")
-TEMPLATES_DIR = os.path.join(CURRENT_DIR, "templates")
+TEMPLATES_DIR = os.path.join(CURRENT_DIR, ".")
 ASSETS_DIR = os.path.join(CURRENT_DIR, "assets")
 
 os.makedirs(TEAMS_DIR, exist_ok=True)
